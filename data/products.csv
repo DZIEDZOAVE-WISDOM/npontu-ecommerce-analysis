@@ -1,0 +1,301 @@
+product_id,product_name,category,base_price
+1,GRO-Purpose-1,Groceries,64.13
+2,GRO-Brother-2,Groceries,59.1
+3,SPO-Ago-3,Sports & Outdoors,246.8
+4,FAS-Site-4,Fashion,55.24
+5,HOM-Face-5,Home & Kitchen,237.74
+6,SPO-Election-6,Sports & Outdoors,248.42
+7,TOY-Dog-7,Toys,80.9
+8,SPO-Chair-8,Sports & Outdoors,388.57
+9,BEA-Since-9,Beauty & Health,141.09
+10,FAS-Blue-10,Fashion,62.73
+11,SPO-Require-11,Sports & Outdoors,254.64
+12,FAS-Sit-12,Fashion,162.18
+13,BEA-Wait-13,Beauty & Health,8.34
+14,HOM-Offer-14,Home & Kitchen,311.75
+15,FAS-Begin-15,Fashion,23.53
+16,BEA-Performance-16,Beauty & Health,58.12
+17,BOO-Knowledge-17,Books,9.98
+18,BOO-Almost-18,Books,15.98
+19,GRO-All-19,Groceries,78.69
+20,ELE-Better-20,Electronics,103.42
+21,HOM-Discover-21,Home & Kitchen,344.95
+22,ELE-Early-22,Electronics,124.81
+23,BEA-Mouth-23,Beauty & Health,141.62
+24,BOO-Play-24,Books,49.46
+25,ELE-Agreement-25,Electronics,68.36
+26,FAS-Option-26,Fashion,208.43
+27,GRO-Decide-27,Groceries,55.29
+28,BEA-Sense-28,Beauty & Health,76.8
+29,GRO-Rate-29,Groceries,15.52
+30,ELE-Science-30,Electronics,347.6
+31,TOY-Offer-31,Toys,92.6
+32,BOO-Kind-32,Books,33.6
+33,FAS-Discussion-33,Fashion,174.63
+34,SPO-List-34,Sports & Outdoors,388.44
+35,FAS-Perform-35,Fashion,140.43
+36,FAS-Fall-36,Fashion,269.5
+37,BOO-Table-37,Books,45.0
+38,GRO-True-38,Groceries,8.9
+39,GRO-According-39,Groceries,42.63
+40,BOO-Song-40,Books,22.89
+41,TOY-Sure-41,Toys,91.7
+42,GRO-Collection-42,Groceries,66.64
+43,FAS-Save-43,Fashion,289.92
+44,BEA-Knowledge-44,Beauty & Health,83.69
+45,ELE-Grow-45,Electronics,390.71
+46,SPO-Fall-46,Sports & Outdoors,48.33
+47,GRO-Clearly-47,Groceries,35.03
+48,ELE-Dinner-48,Electronics,278.52
+49,TOY-Source-49,Toys,9.58
+50,HOM-Great-50,Home & Kitchen,357.83
+51,HOM-Blue-51,Home & Kitchen,398.24
+52,HOM-Best-52,Home & Kitchen,50.91
+53,GRO-Husband-53,Groceries,52.78
+54,BEA-Bill-54,Beauty & Health,130.15
+55,TOY-Her-55,Toys,58.34
+56,ELE-Throw-56,Electronics,123.09
+57,GRO-Guy-57,Groceries,54.17
+58,SPO-Pm-58,Sports & Outdoors,297.25
+59,TOY-Everything-59,Toys,38.77
+60,HOM-Surface-60,Home & Kitchen,244.02
+61,SPO-Animal-61,Sports & Outdoors,389.25
+62,HOM-Show-62,Home & Kitchen,383.98
+63,FAS-Machine-63,Fashion,78.44
+64,BOO-Not-64,Books,32.16
+65,ELE-Capital-65,Electronics,867.26
+66,FAS-Win-66,Fashion,17.37
+67,SPO-Human-67,Sports & Outdoors,96.65
+68,TOY-Bar-68,Toys,79.28
+69,BEA-Old-69,Beauty & Health,86.67
+70,BEA-Finally-70,Beauty & Health,136.6
+71,GRO-Themselves-71,Groceries,49.14
+72,GRO-Production-72,Groceries,60.93
+73,BEA-Present-73,Beauty & Health,141.71
+74,GRO-Value-74,Groceries,24.6
+75,BOO-Training-75,Books,53.43
+76,FAS-High-76,Fashion,244.35
+77,ELE-Participant-77,Electronics,171.32
+78,BEA-Dark-78,Beauty & Health,121.53
+79,BEA-Sea-79,Beauty & Health,65.39
+80,BOO-Available-80,Books,34.66
+81,FAS-Answer-81,Fashion,45.41
+82,ELE-Recently-82,Electronics,415.7
+83,ELE-Drive-83,Electronics,362.95
+84,HOM-Spring-84,Home & Kitchen,222.15
+85,BEA-Figure-85,Beauty & Health,56.12
+86,HOM-Base-86,Home & Kitchen,18.37
+87,TOY-Top-87,Toys,67.82
+88,BOO-Early-88,Books,17.22
+89,HOM-Trial-89,Home & Kitchen,145.66
+90,TOY-Blood-90,Toys,113.61
+91,BOO-Husband-91,Books,17.03
+92,TOY-Fall-92,Toys,86.74
+93,ELE-Long-93,Electronics,124.63
+94,FAS-Prove-94,Fashion,289.11
+95,BOO-They-95,Books,43.3
+96,HOM-His-96,Home & Kitchen,160.93
+97,ELE-Commercial-97,Electronics,1197.4
+98,HOM-Hospital-98,Home & Kitchen,310.64
+99,FAS-Hear-99,Fashion,129.2
+100,GRO-Determine-100,Groceries,23.73
+101,ELE-Religious-101,Electronics,779.5
+102,BOO-Example-102,Books,12.97
+103,BEA-Science-103,Beauty & Health,69.93
+104,BOO-Write-104,Books,18.31
+105,BEA-Result-105,Beauty & Health,16.72
+106,TOY-Raise-106,Toys,34.62
+107,GRO-Away-107,Groceries,64.64
+108,SPO-Politics-108,Sports & Outdoors,260.28
+109,BOO-Prove-109,Books,26.94
+110,GRO-Congress-110,Groceries,9.04
+111,ELE-None-111,Electronics,223.33
+112,HOM-Shoulder-112,Home & Kitchen,105.46
+113,SPO-Election-113,Sports & Outdoors,346.18
+114,BEA-Common-114,Beauty & Health,103.25
+115,HOM-Maintain-115,Home & Kitchen,359.91
+116,GRO-Hundred-116,Groceries,19.67
+117,TOY-Expect-117,Toys,18.77
+118,ELE-Wish-118,Electronics,844.58
+119,TOY-Push-119,Toys,65.99
+120,TOY-Rise-120,Toys,23.4
+121,BEA-Onto-121,Beauty & Health,111.61
+122,FAS-Discuss-122,Fashion,278.16
+123,BOO-Reveal-123,Books,43.27
+124,GRO-Garden-124,Groceries,53.48
+125,FAS-Threat-125,Fashion,294.83
+126,BEA-Special-126,Beauty & Health,81.8
+127,FAS-Stand-127,Fashion,298.91
+128,BOO-Arrive-128,Books,54.35
+129,SPO-Drop-129,Sports & Outdoors,355.4
+130,GRO-Term-130,Groceries,28.44
+131,HOM-Almost-131,Home & Kitchen,354.67
+132,TOY-Support-132,Toys,108.48
+133,TOY-Four-133,Toys,53.3
+134,ELE-Institution-134,Electronics,788.34
+135,HOM-Executive-135,Home & Kitchen,468.78
+136,BEA-Attorney-136,Beauty & Health,135.29
+137,BEA-Development-137,Beauty & Health,89.2
+138,TOY-White-138,Toys,19.36
+139,HOM-Yes-139,Home & Kitchen,487.23
+140,FAS-Our-140,Fashion,56.63
+141,FAS-Under-141,Fashion,150.83
+142,HOM-Serious-142,Home & Kitchen,331.2
+143,ELE-Forward-143,Electronics,252.31
+144,BEA-Difference-144,Beauty & Health,39.4
+145,SPO-Reality-145,Sports & Outdoors,87.95
+146,TOY-Money-146,Toys,80.76
+147,GRO-Individual-147,Groceries,58.23
+148,TOY-Usually-148,Toys,71.65
+149,BEA-Who-149,Beauty & Health,78.78
+150,BOO-Question-150,Books,19.59
+151,BOO-Low-151,Books,37.44
+152,BOO-Character-152,Books,26.62
+153,BOO-Evidence-153,Books,54.84
+154,HOM-Chair-154,Home & Kitchen,400.48
+155,BOO-Employee-155,Books,40.48
+156,GRO-Size-156,Groceries,40.42
+157,SPO-Option-157,Sports & Outdoors,107.47
+158,TOY-Nothing-158,Toys,39.45
+159,HOM-Everyone-159,Home & Kitchen,387.75
+160,TOY-Skin-160,Toys,27.84
+161,BEA-Pattern-161,Beauty & Health,73.14
+162,BOO-Later-162,Books,55.32
+163,HOM-Water-163,Home & Kitchen,377.64
+164,SPO-Past-164,Sports & Outdoors,372.76
+165,ELE-Inside-165,Electronics,685.68
+166,GRO-High-166,Groceries,77.16
+167,ELE-Discuss-167,Electronics,136.65
+168,SPO-Certainly-168,Sports & Outdoors,166.34
+169,GRO-Mr-169,Groceries,22.94
+170,HOM-Minute-170,Home & Kitchen,97.2
+171,ELE-Benefit-171,Electronics,503.9
+172,BOO-Someone-172,Books,43.28
+173,TOY-Anyone-173,Toys,15.89
+174,FAS-Traditional-174,Fashion,188.35
+175,BOO-Break-175,Books,24.73
+176,GRO-Claim-176,Groceries,42.43
+177,FAS-Product-177,Fashion,103.54
+178,TOY-Collection-178,Toys,86.07
+179,HOM-Structure-179,Home & Kitchen,358.82
+180,GRO-Response-180,Groceries,24.9
+181,GRO-Knowledge-181,Groceries,34.74
+182,FAS-Pick-182,Fashion,261.45
+183,SPO-Attack-183,Sports & Outdoors,51.01
+184,GRO-Image-184,Groceries,41.12
+185,SPO-I-185,Sports & Outdoors,93.82
+186,TOY-Pick-186,Toys,86.62
+187,TOY-Management-187,Toys,13.69
+188,HOM-Newspaper-188,Home & Kitchen,178.93
+189,BEA-Enter-189,Beauty & Health,88.94
+190,TOY-On-190,Toys,72.77
+191,BOO-Traditional-191,Books,23.05
+192,FAS-Yes-192,Fashion,167.37
+193,SPO-Activity-193,Sports & Outdoors,338.79
+194,FAS-Response-194,Fashion,18.85
+195,BEA-Set-195,Beauty & Health,10.63
+196,GRO-Building-196,Groceries,30.09
+197,BEA-Rest-197,Beauty & Health,52.36
+198,TOY-Value-198,Toys,94.24
+199,BEA-Not-199,Beauty & Health,144.96
+200,GRO-Social-200,Groceries,8.66
+201,SPO-Example-201,Sports & Outdoors,93.86
+202,BOO-Specific-202,Books,34.73
+203,GRO-Put-203,Groceries,12.79
+204,TOY-Grow-204,Toys,117.3
+205,BEA-Brother-205,Beauty & Health,108.62
+206,HOM-Finally-206,Home & Kitchen,400.67
+207,GRO-Learn-207,Groceries,35.81
+208,FAS-Coach-208,Fashion,32.75
+209,SPO-Long-209,Sports & Outdoors,90.05
+210,BOO-About-210,Books,50.98
+211,ELE-Seven-211,Electronics,841.77
+212,ELE-Type-212,Electronics,249.29
+213,ELE-Serve-213,Electronics,558.71
+214,TOY-Everyone-214,Toys,69.51
+215,TOY-Month-215,Toys,28.48
+216,SPO-Sound-216,Sports & Outdoors,126.37
+217,TOY-Could-217,Toys,65.87
+218,TOY-Movement-218,Toys,70.09
+219,BOO-While-219,Books,45.15
+220,HOM-Born-220,Home & Kitchen,135.15
+221,TOY-Truth-221,Toys,25.77
+222,BOO-Process-222,Books,5.79
+223,BOO-Fire-223,Books,10.05
+224,GRO-Thought-224,Groceries,5.18
+225,BOO-Purpose-225,Books,58.87
+226,SPO-Movement-226,Sports & Outdoors,200.19
+227,FAS-Politics-227,Fashion,231.38
+228,SPO-Decide-228,Sports & Outdoors,199.92
+229,ELE-Claim-229,Electronics,584.37
+230,SPO-Hour-230,Sports & Outdoors,171.43
+231,FAS-Sound-231,Fashion,285.25
+232,BEA-Color-232,Beauty & Health,11.57
+233,GRO-Notice-233,Groceries,3.19
+234,HOM-Start-234,Home & Kitchen,259.02
+235,ELE-Win-235,Electronics,670.28
+236,SPO-Nice-236,Sports & Outdoors,81.92
+237,TOY-Why-237,Toys,113.72
+238,FAS-A-238,Fashion,17.69
+239,TOY-Place-239,Toys,79.28
+240,BEA-Game-240,Beauty & Health,88.44
+241,FAS-Middle-241,Fashion,176.28
+242,ELE-After-242,Electronics,576.99
+243,HOM-Brother-243,Home & Kitchen,413.01
+244,BEA-Woman-244,Beauty & Health,60.98
+245,ELE-Him-245,Electronics,799.21
+246,HOM-Unit-246,Home & Kitchen,109.96
+247,SPO-Theory-247,Sports & Outdoors,101.54
+248,BOO-Surface-248,Books,6.0
+249,HOM-Food-249,Home & Kitchen,314.85
+250,GRO-Education-250,Groceries,7.55
+251,TOY-Article-251,Toys,51.16
+252,FAS-Effect-252,Fashion,16.75
+253,FAS-Unit-253,Fashion,85.6
+254,GRO-Our-254,Groceries,11.22
+255,SPO-Your-255,Sports & Outdoors,152.37
+256,HOM-Bar-256,Home & Kitchen,440.57
+257,BEA-Bed-257,Beauty & Health,65.6
+258,SPO-Sign-258,Sports & Outdoors,127.17
+259,FAS-Mention-259,Fashion,132.81
+260,TOY-Team-260,Toys,98.37
+261,ELE-Authority-261,Electronics,891.39
+262,BEA-Soon-262,Beauty & Health,58.94
+263,GRO-No-263,Groceries,47.28
+264,GRO-Space-264,Groceries,74.6
+265,SPO-Car-265,Sports & Outdoors,110.67
+266,GRO-Career-266,Groceries,60.57
+267,ELE-Receive-267,Electronics,323.97
+268,BOO-May-268,Books,54.64
+269,BOO-Your-269,Books,32.31
+270,ELE-Often-270,Electronics,418.06
+271,HOM-Company-271,Home & Kitchen,63.49
+272,BEA-Evidence-272,Beauty & Health,6.57
+273,ELE-News-273,Electronics,1024.21
+274,ELE-Turn-274,Electronics,417.21
+275,BOO-Policy-275,Books,42.22
+276,BEA-Land-276,Beauty & Health,88.15
+277,GRO-Development-277,Groceries,8.5
+278,SPO-Woman-278,Sports & Outdoors,131.42
+279,ELE-Notice-279,Electronics,686.76
+280,SPO-Someone-280,Sports & Outdoors,305.9
+281,GRO-Show-281,Groceries,62.94
+282,GRO-Road-282,Groceries,9.11
+283,FAS-Deep-283,Fashion,292.53
+284,BOO-Sell-284,Books,35.22
+285,SPO-Forget-285,Sports & Outdoors,300.07
+286,SPO-Inside-286,Sports & Outdoors,153.35
+287,FAS-Remain-287,Fashion,290.91
+288,ELE-Rate-288,Electronics,925.74
+289,BEA-Hour-289,Beauty & Health,130.7
+290,BOO-Left-290,Books,9.63
+291,SPO-We-291,Sports & Outdoors,104.58
+292,ELE-Nation-292,Electronics,995.14
+293,FAS-Live-293,Fashion,52.52
+294,SPO-Camera-294,Sports & Outdoors,52.24
+295,HOM-End-295,Home & Kitchen,296.93
+296,SPO-Down-296,Sports & Outdoors,160.84
+297,BEA-Attack-297,Beauty & Health,39.32
+298,GRO-Ground-298,Groceries,78.91
+299,BEA-Against-299,Beauty & Health,55.78
+300,BEA-Per-300,Beauty & Health,17.11
